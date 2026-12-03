@@ -45,6 +45,6 @@ Use **Save results as CSV** to download the results to your computer. The app do
 - I used mock data and a simple model instead of a medical API or a large language model.
 - The app shows a disclaimer because these suggestions are not diagnoses.
 
-## AI usage
+## Copilot usage
 
-I used GitHub Copilot in VS Code to help with the Flask routes, model code, page templates, styling, and this README. I checked the changes with the Flask test client and Python syntax checks, and adjusted the error handling and result display after reviewing the output.
+I used GitHub Copilot to build the frontend and workflow for this project.
