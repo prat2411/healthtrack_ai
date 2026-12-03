@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HealthTrack AI - Results</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header class="page-header">
+            <h1>Possible conditions</h1>
+        </header>
+
+        <section class="symptom-summary" aria-label="Symptoms entered">
+            <span class="summary-label">Symptoms entered</span>
+            <p>{{ symptoms }}</p>
+        </section>
+
+        <section class="results" aria-labelledby="results-heading">
+            <h2 id="results-heading">Possible conditions</h2>
+            <ol>
+                {% for prediction in predictions %}
+                    <li>
+                        <span class="condition-name">{{ prediction.condition }}</span>
+                        <span class="confidence">{{ prediction.confidence }}% confidence</span>
+                    </li>
+                {% endfor %}
+            </ol>
+        </section>
+
+        <div class="result-actions">
+            <form method="post" action="{{ url_for('save_results') }}">
+                <input type="hidden" name="symptoms" value="{{ symptoms }}">
+                <button type="submit">Save results as CSV</button>
+            </form>
+            <a class="back-link" href="{{ url_for('index') }}">Try other symptoms</a>
+        </div>
+
+        <p class="disclaimer">
+            Results are suggestions, not a diagnosis. Contact a healthcare professional for advice.
+        </p>
+    </main>
+</body>
+</html>

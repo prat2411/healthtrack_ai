@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>HealthTrack AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="container">
+        <header class="page-header">
+            <h1>Enter your symptoms</h1>
+            <p class="intro">List the symptoms you have noticed.</p>
+        </header>
+
+        <form method="post" action="{{ url_for('submit_symptoms') }}">
+            <label for="symptoms">Symptoms</label>
+            <textarea
+                id="symptoms"
+                name="symptoms"
+                rows="5"
+                placeholder="For example: fever, headache, cough"
+            >{{ symptoms }}</textarea>
+
+            {% if error %}
+                <p class="error" role="alert">{{ error }}</p>
+            {% endif %}
+
+            <button type="submit">Check symptoms</button>
+        </form>
+
+        <p class="disclaimer">
+            Results are suggestions, not a diagnosis. Contact a healthcare professional for advice.
+        </p>
+    </main>
+</body>
+</html>

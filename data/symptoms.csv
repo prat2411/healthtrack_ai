@@ -1,0 +1,26 @@
+symptoms,condition
+fever cough sore throat runny nose,Common cold
+stuffy nose sneezing mild cough,Common cold
+runny nose sore throat congestion,Common cold
+cough nasal congestion low fever,Common cold
+sneezing runny nose mild fatigue,Common cold
+fever body aches chills headache,Influenza
+high fever fatigue muscle aches dry cough,Influenza
+chills fever headache weakness,Influenza
+body aches cough fever and exhaustion,Influenza
+sudden fever chills and severe fatigue,Influenza
+sneezing itchy eyes runny nose,Seasonal allergies
+itchy throat watery eyes nasal congestion,Seasonal allergies
+sneezing itchy nose and watery eyes,Seasonal allergies
+runny nose itchy eyes without fever,Seasonal allergies
+nose congestion sneezing and itchy throat,Seasonal allergies
+throbbing headache nausea sensitivity to light,Migraine
+severe one sided headache and light sensitivity,Migraine
+headache nausea and sensitivity to sound,Migraine
+pulsing head pain with blurred vision,Migraine
+intense headache with nausea and dizziness,Migraine
+nausea vomiting stomach cramps,Stomach bug
+diarrhea nausea and stomach pain,Stomach bug
+vomiting diarrhea and abdominal cramps,Stomach bug
+stomach cramps nausea and loose stool,Stomach bug
+abdominal pain vomiting and diarrhea,Stomach bug
